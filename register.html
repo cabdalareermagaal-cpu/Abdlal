@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<style>
+  legend{
+background-color:lightblue;
+color:brown;
+}
+form {
+
+  
+  background-color:green;
+}
+label{
+  background-image: white;
+  color: black;
+}
+</style>
+<body>
+  
+<nav>
+    <a href="index.html">Home</a>
+    <a href="team.html">Team</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<h2>Registration Form</h2>
+
+  <form action="" method="get" accept-charset="utf-8">
+    <fieldset><legend>
+       Registration form
+    </legend>
+     <p>
+     <label for="firstName">firstName:</label>
+  <input type="text" name="firstName" id="firstName" placeholder="Enter First Name">
+  </p>
+        <p>
+           <label for="middleName">middleName:</label>
+  <input type="text" name="middleName" id="middleName" placeholder="Enter midle name" </p
+  
+      <p>
+      <label for="lastName">lastName:</label>
+  <input type="text   " name="lastName" id="lastName" placeholder="Enter last name ">
+     </p> 
+     <p>
+        
+     <label for="email">email:</label>
+  <input type="text" name="email" id="email" placeholder="Enter your email">
+     </p>
+     <p>
+      <label for="password">password:</label>
+     <input type="password" name="password" id="password" placeholder="password" maxlength="4" minlength="2" required />
+       
+     </p>
+     <p>
+     <label for="Mobile">Mobile:</label>
+     <input type="tel" name="Mobil" id="Mobile"  maxlength="17" minlength="5"/ placeholder="Tell Number">
+     </p>
+     <p>
+     <label for="gender"> choose your Gender </label><br>
+     <label for="">male</label>
+     <input type="radio" name="gender"><br>
+     <label >female</label>
+     <input type="radio" name="gender" ><br>
+     <label>others</label>
+     <input type="radio" name="gender" id="" value="" />
+     </p>
+
+<label>Country</label><br>
+<select>
+  <option>Select</option>
+    <option>Somalia</option>
+    <option>Djibouti</option>
+    <option>Kenya</option>
+    <option>Ethiopia</option>
+</select>
+
+<br><br>
+
+ <p>
+       <input type="submit" name="submit"  value="Registet" >&nbsp;&nbsp; <input type="reset" name="reset"  value="Clear Form Control" />
+     </p>
+</form>
+
+</body>
+</html>
